@@ -6,7 +6,7 @@
   const timeout = setTimeout(() => controller.abort(), 20000);
   async function load() {
     try {
-      const response = await fetch('/api/featured-news', {
+      const response = await fetch('https://script.google.com/macros/s/AKfycbziFl6qhESmgs-fKy7QfS_8PkV33O_yEluGLHBX500n4AE2v41oQkRmstJiBKucAz6WaQ/exec', {
         signal: controller.signal, headers: {Accept: 'application/json'}
       });
       if (!response.ok) throw new Error('unavailable');
