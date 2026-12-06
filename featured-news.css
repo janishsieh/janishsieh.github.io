@@ -11,3 +11,8 @@
 #featured-status { margin-top: 16px; }
 @media(max-width:620px) { #fn-list { grid-template-columns: 1fr; gap: 10px; } }
 @media(prefers-reduced-motion:reduce) { #fn-list .fn-card { transition: none; } #fn-list .fn-card:hover { transform: none; } }
+
+/* Action advice from the selected Google Sheet record. */
+#fn-list .fn-action { margin: 18px 0; padding: 0 0 0 12px; border-left: 2px solid var(--line); }
+#fn-list .fn-action strong { display: block; font-size: 12px; color: var(--ink); font-weight: 600; }
+#fn-list .fn-action p { margin: 6px 0 0; font-size: 13px; line-height: 1.8; white-space: pre-line; }

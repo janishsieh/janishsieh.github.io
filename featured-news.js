@@ -40,7 +40,15 @@
         link.textContent = '閱讀原文 ↗';
         const summary = document.createElement('p');
         summary.textContent = String(n.summaryZh ?? '');
-        card.append(topic, meta, heading, summary, link);
+        const action = document.createElement('div');
+        action.className = 'fn-action';
+        const actionLabel = document.createElement('strong');
+        actionLabel.textContent = '行動建議 Action';
+        const actionText = document.createElement('p');
+        actionText.textContent = typeof n.action === 'string' && n.action.trim()
+          ? n.action.trim() : '尚未提供行動建議。';
+        action.append(actionLabel, actionText);
+        card.append(topic, meta, heading, summary, action, link);
         fragment.append(card);
       });
       list.replaceChildren(fragment);
