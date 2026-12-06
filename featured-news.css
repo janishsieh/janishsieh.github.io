@@ -1,12 +1,13 @@
-
-  #featured-news { max-width: 760px; margin: 0 auto; font-family: system-ui, "Noto Sans TC", sans-serif; }
-  .fn-card { border: 1px solid #8884; border-radius: 12px; padding: 16px; margin-bottom: 12px; }
-  .fn-card h3 { margin: 6px 0 8px; font-size: 17px; line-height: 1.4; }
-  .fn-card h3 a { color: inherit; text-decoration: none; }
-  .fn-card h3 a:hover { text-decoration: underline; }
-  .fn-meta { font-size: 13px; opacity: .7; display: flex; flex-wrap: wrap; gap: 6px 12px; }
-  .fn-tag { font-size: 12px; padding: 2px 8px; border-radius: 6px; background: #8883; }
-  .fn-card p { margin: 6px 0; font-size: 15px; line-height: 1.7; }
-
-#fn-list[aria-busy="true"]{color:var(--muted)}
-.fn-card p{white-space:pre-line;overflow-wrap:anywhere}
+/* Matches the original SEARCH SIGNALS layout. */
+#featured-news { width: 100%; margin: 0; }
+#fn-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+#fn-list .fn-card { min-width: 0; border: 0; border-top: 2px solid #ff6666; border-radius: 0; padding: 22px 0; margin: 0; background: transparent; transition: transform .35s; }
+#fn-list .fn-card:hover { transform: translateY(-7px); }
+#fn-list .fn-tag { font-size: 11px; letter-spacing: .04em; color: var(--muted); padding: 0; background: none; border-radius: 0; }
+#fn-list .fn-meta { font-size: 11px; color: var(--muted); margin: 9px 0 0; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+#fn-list h3 { font-size: 21px; line-height: 1.6; margin: 15px 0; overflow-wrap: anywhere; }
+#fn-list p { font-size: 13px; color: var(--muted); white-space: pre-line; overflow-wrap: anywhere; }
+#fn-list .fn-link { font-size: 12px; color: var(--blue); border-bottom: 1px solid; }
+#featured-status { margin-top: 16px; }
+@media(max-width:620px) { #fn-list { grid-template-columns: 1fr; gap: 10px; } }
+@media(prefers-reduced-motion:reduce) { #fn-list .fn-card { transition: none; } #fn-list .fn-card:hover { transform: none; } }
